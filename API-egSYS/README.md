@@ -2,11 +2,13 @@
 
 Este projeto está sendo desenvolvido em uma série de aulas no Canal do Youtube da [e-Programar](https://www.youtube.com/EnsinandoProgramar)
 
-**Objetivo:** - Desenvolver um endpoint de listagem de categorias de tarefas, por exemplo: Casa,
+**Objetivo 1:** - Desenvolver um endpoint de listagem de categorias de tarefas, por exemplo: Casa,
 Trabalho, etc. Crie quantas achar necessário. Uma categoria deve ter:
 - id;
 - descrição;
-- Desenvolver um CRUD (criação, leitura, atualização e exclusão) de tarefas. Uma tarefa
+
+
+**Objetivo 2:** - Desenvolver um CRUD (criação, leitura, atualização e exclusão) de tarefas. Uma tarefa
   deve ter no mínimo:
 - id;
 - título;
@@ -20,7 +22,9 @@ Trabalho, etc. Crie quantas achar necessário. Uma categoria deve ter:
 - Kotlin
 - Spring Boot
 - Spring Web
+- Spring Data
 - H2 Database
 - JPA
-  _ Spring Data
 - Maven
+- Swagger
+- Junit
