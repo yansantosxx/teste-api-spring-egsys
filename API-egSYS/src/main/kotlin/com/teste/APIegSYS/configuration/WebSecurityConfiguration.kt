@@ -21,7 +21,6 @@ class WebSecurityConfiguration : WebSecurityConfigurerAdapter() {
             .antMatchers(HttpMethod.DELETE, "/").hasRole("ADMIN")
             .antMatchers(HttpMethod.PUT, "/").hasRole("ADMIN")
             .antMatchers(HttpMethod.POST,"/").hasRole("ADMIN")
-            .antMatchers(HttpMethod.GET, "/swagger-ui.html").hasRole("ADMIN")
             .antMatchers(HttpMethod.GET, "/categorias/buscarTodasCategorias").permitAll()
             .antMatchers(HttpMethod.GET, "/tarefas/buscarTodasTarefas").permitAll()
             .anyRequest()
